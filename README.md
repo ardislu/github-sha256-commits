@@ -1,5 +1,8 @@
 # GitHub SHA-256 Commits
 
+> [!NOTE]  
+> SHA-256 git repositories on GitHub [entered public preview on 2026-12-03](https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/). The instructions below are no longer relevant.
+
 This repo is using SHA-256 for its commit hashes. 
 
 To confirm, clone this repo and then run:
